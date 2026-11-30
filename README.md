@@ -36,7 +36,7 @@ Make sure you have these installed:
 ### Installation
 **1. Clone the repository**
 ```bash
-git clone https://github.com/ggreeshma-lab/miniproject.git
+git clone https://github.com/krsreevidya/Event-registration-portal.git
 cd miniproject
 ```
 
@@ -87,9 +87,9 @@ http://localhost:3000
 
 
 ## 👩‍💻 Developed By
-**Golconda Greeshma**
+**Kesani Renu Sreevidya**
 B.E. Computer Science — Neil Gogte Institute of Technology (2023–27)
-GitHub: [github.com/ggreeshma-lab](https://github.com/ggreeshma-lab)
+GitHub: [github.com/ggreeshma-lab](https://github.com/krsreevidya)
 
 ## 📄 License
 This project is for educational purposes — Mini Project | NGIT | 2026
