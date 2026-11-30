@@ -89,7 +89,7 @@ http://localhost:3000
 ## 👩‍💻 Developed By
 **Kesani Renu Sreevidya**
 B.E. Computer Science — Neil Gogte Institute of Technology (2023–27)
-GitHub: [github.com/ggreeshma-lab](https://github.com/krsreevidya)
+GitHub: [github.com/krsreevidya](https://github.com/krsreevidya)
 
 ## 📄 License
 This project is for educational purposes — Mini Project | NGIT | 2026
